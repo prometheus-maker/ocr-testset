@@ -6,6 +6,8 @@ Tesseract (pytesseract), EasyOCR, RapidOCR, PaddleOCR and docTR on it.
 
 Every image `NAME.jpg|png` has its text in `NAME.gt.txt`.
 
+Need OCR as an API instead of running an engine yourself? [Run on Apify](https://apify.com/prometheus-maker/image-to-text-ocr?fpr=ntnb5t) (41 languages). Apify links are referral links.
+
 | Folder | Images | What | Source and license |
 |---|---|---|---|
 | `receipts/` | 80 | Photos of shop and restaurant receipts (Indonesia; personal details already blurred by the dataset) | [CORD v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2) test split, revision `7f0115a`, by NAVER Clova, **CC BY 4.0** |
